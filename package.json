@@ -6,13 +6,13 @@
   "type": "module",
   "private": true,
   "license": "MIT",
-  "homepage": "https://github.com/ofcrs/round-videos-tg-bot#readme",
+  "homepage": "https://github.com/ofcRS/round-videos-tg-bot#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ofcrs/round-videos-tg-bot.git"
+    "url": "git+https://github.com/ofcRS/round-videos-tg-bot.git"
   },
   "bugs": {
-    "url": "https://github.com/ofcrs/round-videos-tg-bot/issues"
+    "url": "https://github.com/ofcRS/round-videos-tg-bot/issues"
   },
   "keywords": [
     "telegram",
