@@ -1,0 +1,41 @@
+{
+  "name": "round-videos-tg-bot",
+  "version": "0.1.0",
+  "description": "Telegram bot that turns any video into a round video note (the circle format) via ffmpeg.",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://github.com/ofcrs/round-videos-tg-bot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ofcrs/round-videos-tg-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ofcrs/round-videos-tg-bot/issues"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "video-note",
+    "ffmpeg",
+    "bun",
+    "grammy"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "grammy": "^1.42.0"
+  }
+}
